@@ -8,6 +8,16 @@
     <lastBuildDate>Sun, 09 Aug 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://tunzua.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Tax news digest — Mon, 30 Nov 2026</title>
+      <link>https://tunzua.com/blog/tax-news-digest-2026-11-30.html</link>
+      <guid>https://tunzua.com/blog/tax-news-digest-2026-11-30.html</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Goods and Services Tax | GST Invoice Management System (IMS): ITC Reconciliation, Credit Notes and Monthly Compliance (TaxGuru). Income Tax | Starting a Seafarer’s Tax Year under Income-tax Act, 2025: Status, Filing Triggers and Records (TaxGuru). Income Tax | Foreign Sea Salary Credited to an NRE Account, and ITR Filing for Seafarers (TaxGuru).</description>
+      <enclosure url="https://tunzua.com/blog/og/tax-news-digest-2026-11-30.png" length="68084" type="image/png"/>
+      <media:content url="https://tunzua.com/blog/og/tax-news-digest-2026-11-30.png" medium="image" type="image/png" width="1200" height="630"/>
+      <media:thumbnail url="https://tunzua.com/blog/og/tax-news-digest-2026-11-30.png" width="1200" height="630"/>
+    </item>
+    <item>
       <title>Tax news digest — Sun, 29 Nov 2026</title>
       <link>https://tunzua.com/blog/tax-news-digest-2026-11-29.html</link>
       <guid>https://tunzua.com/blog/tax-news-digest-2026-11-29.html</guid>
@@ -296,16 +306,6 @@
       <enclosure url="https://tunzua.com/blog/og/tax-news-digest-2026-11-01.png" length="60000" type="image/png"/>
       <media:content url="https://tunzua.com/blog/og/tax-news-digest-2026-11-01.png" medium="image" type="image/png" width="1200" height="630"/>
       <media:thumbnail url="https://tunzua.com/blog/og/tax-news-digest-2026-11-01.png" width="1200" height="630"/>
-    </item>
-    <item>
-      <title>Tax news digest — Sat, 31 Oct 2026</title>
-      <link>https://tunzua.com/blog/tax-news-digest-2026-10-31.html</link>
-      <guid>https://tunzua.com/blog/tax-news-digest-2026-10-31.html</guid>
-      <pubDate>Sat, 31 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Goods and Services Tax | IIM Raipur Foundation’s ₹10.70 Crore Incubation Project Taxable at 18% GST: AAR Chhattisgarh (TaxGuru). Insurance | Tata AIA Sampoorna Raksha Supreme: UIN 110N160V06 Benefits, Limits, Tax and Claims Guide (TaxGuru). Custom Duty | CBIC Revises Customs Tariff Values for Edible Oils, Gold, Silver, Brass Scrap and Areca Nuts from 31 October 2026 (TaxGuru).</description>
-      <enclosure url="https://tunzua.com/blog/og/tax-news-digest-2026-10-31.png" length="60000" type="image/png"/>
-      <media:content url="https://tunzua.com/blog/og/tax-news-digest-2026-10-31.png" medium="image" type="image/png" width="1200" height="630"/>
-      <media:thumbnail url="https://tunzua.com/blog/og/tax-news-digest-2026-10-31.png" width="1200" height="630"/>
     </item>
   </channel>
 </rss>
