@@ -139,16 +139,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://tunzua.com/blog/tax-news-digest-2026-12-01.html</loc>
-    <image:image>
-      <image:loc>https://tunzua.com/blog/og/tax-news-digest-2026-12-01.png</image:loc>
-      <image:title>Tax news digest — 2026-12-01</image:title>
-    </image:image>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://tunzua.com/blog/monthly/2026-12.html</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -449,5 +439,15 @@
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://tunzua.com/blog/tax-news-digest-2027-01-02.html</loc>
+    <image:image>
+      <image:loc>https://tunzua.com/blog/og/tax-news-digest-2027-01-02.png</image:loc>
+      <image:title>Tax news digest — 2027-01-02</image:title>
+    </image:image>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

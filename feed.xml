@@ -8,6 +8,16 @@
     <lastBuildDate>Sun, 09 Aug 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://tunzua.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Tax news digest — Sat, 02 Jan 2027</title>
+      <link>https://tunzua.com/blog/tax-news-digest-2027-01-02.html</link>
+      <guid>https://tunzua.com/blog/tax-news-digest-2027-01-02.html</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Income Tax | Third-Party Excel Sheet Cannot Prove Cash Payment Without Corroboration: ITAT Ahmedabad (TaxGuru). Income Tax | Section 263 Revision Quashed Where Rental Income and Unsecured Loan Were Examined: ITAT Kolkata (TaxGuru). Income Tax | Section 263 Revision Invalid Where AO Examined Rental Income and Unsecured Loans: ITAT Kolkata (TaxGuru).</description>
+      <enclosure url="https://tunzua.com/blog/og/tax-news-digest-2027-01-02.png" length="59696" type="image/png"/>
+      <media:content url="https://tunzua.com/blog/og/tax-news-digest-2027-01-02.png" medium="image" type="image/png" width="1200" height="630"/>
+      <media:thumbnail url="https://tunzua.com/blog/og/tax-news-digest-2027-01-02.png" width="1200" height="630"/>
+    </item>
+    <item>
       <title>Tax news digest — Fri, 01 Jan 2027</title>
       <link>https://tunzua.com/blog/tax-news-digest-2027-01-01.html</link>
       <guid>https://tunzua.com/blog/tax-news-digest-2027-01-01.html</guid>
@@ -296,16 +306,6 @@
       <enclosure url="https://tunzua.com/blog/og/tax-news-digest-2026-12-03.png" length="59067" type="image/png"/>
       <media:content url="https://tunzua.com/blog/og/tax-news-digest-2026-12-03.png" medium="image" type="image/png" width="1200" height="630"/>
       <media:thumbnail url="https://tunzua.com/blog/og/tax-news-digest-2026-12-03.png" width="1200" height="630"/>
-    </item>
-    <item>
-      <title>Tax news digest — Tue, 01 Dec 2026</title>
-      <link>https://tunzua.com/blog/tax-news-digest-2026-12-01.html</link>
-      <guid>https://tunzua.com/blog/tax-news-digest-2026-12-01.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Custom Duty | Areca Nuts With 10–15% Moisture Content Classifiable as Raw Areca Nuts Under CTH 0802: CAAR Mumbai (TaxGuru). Income Tax | Section 148 Notice Issued Beyond Three Years With PCIT Approval Invalid: ITAT Hyderabad (TaxGuru). Company Law | NFRA Powers Upheld but Auditor Disciplinary Proceedings Quashed for Institutional Bias: Delhi HC (TaxGuru).</description>
-      <enclosure url="https://tunzua.com/blog/og/tax-news-digest-2026-12-01.png" length="69278" type="image/png"/>
-      <media:content url="https://tunzua.com/blog/og/tax-news-digest-2026-12-01.png" medium="image" type="image/png" width="1200" height="630"/>
-      <media:thumbnail url="https://tunzua.com/blog/og/tax-news-digest-2026-12-01.png" width="1200" height="630"/>
     </item>
   </channel>
 </rss>
